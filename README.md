@@ -4,7 +4,10 @@
 
 # Multi-Agent Patterns
 
-> **🐧 中文網頁版** — *coming soon on [penchan.co](https://penchan.co)*
+> **🐧 中文網頁版**
+> - [Orchestration Playbook — 多 Agent 協作實戰手冊](https://penchan.co/ai/orchestration-playbook/)
+> - [Development Workflow — 開發流程設計](https://penchan.co/ai/orchestration-dev-workflow/)
+> - [Algorithm Development — 演算法開發實錄](https://penchan.co/ai/orchestration-algo-dev/)
 
 A practical pattern catalog for multi-agent AI systems. Not a framework — a reference for designing agent collaboration, regardless of your stack.
 
