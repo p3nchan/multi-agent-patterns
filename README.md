@@ -21,10 +21,10 @@ A reference catalog for **designing** multi-agent AI collaboration. Not a framew
 |---|---|---|
 | Deciding *which* multi-agent topology to adopt | ✅ This repo | — |
 | Reading decision records of a real cross-model design review | ✅ This repo | — |
-| Looking for **runtime** ops patterns (circuit breaker, HITL, file blackboard) | — | [cc-orchestrator](https://github.com/p3nchan/orchestration-playbook) (companion repo) |
+| Looking for **runtime** ops patterns (circuit breaker, HITL, file blackboard) | — | [cc-orchestrator](https://github.com/p3nchan/cc-orchestrator) (companion repo) |
 | Looking for a framework to install (AutoGen / CrewAI / LangGraph) | — | Those frameworks |
 
-This repo answers **"what to build"**. Its companion repo [cc-orchestrator](https://github.com/p3nchan/orchestration-playbook) answers **"how to keep it running."**
+This repo answers **"what to build"**. Its companion repo [cc-orchestrator](https://github.com/p3nchan/cc-orchestrator) answers **"how to keep it running."**
 
 ---
 
@@ -133,7 +133,7 @@ External models flagged these as worth implementing. Status reflects current int
 |---------|--------|-------|:------:|
 | Generator → Verifier → Refiner | GPT-5.4 (LangGraph) | Better than debate for factual/code tasks | 📋 Planning |
 | Planner → Executor → Replanner | GPT-5.4 (AutoGen) | Small planning loop outperforms multi-agent chatter | 📋 Planning |
-| HITL Gate / Interrupt / Resume | GPT-5.4 + Gemini | Mandatory for expensive or irreversible actions | ✅ Lives in [cc-orchestrator](https://github.com/p3nchan/orchestration-playbook/blob/main/patterns/hitl-escalation.md) |
+| HITL Gate / Interrupt / Resume | GPT-5.4 + Gemini | Mandatory for expensive or irreversible actions | ✅ Lives in [cc-orchestrator](https://github.com/p3nchan/cc-orchestrator/blob/main/patterns/communication/hitl-escalation.md) |
 | Chain-of-Verification (CoVe) | Gemini | Generate → plan verification questions → check → revise | 📋 Planning |
 | Skill-Based Dynamic Routing | Gemini | Dispatcher routes tasks to specialist agents by capability | 🤔 Considering |
 
@@ -199,10 +199,10 @@ MIT — use these patterns however you want.
 |---|---|---|
 | 決定要採用哪個 multi-agent topology | ✅ 這個 repo | — |
 | 想看一場真實 cross-model design review 留下的決策紀錄 | ✅ 這個 repo | — |
-| 找 **runtime** ops pattern（circuit breaker、HITL、file blackboard） | — | [cc-orchestrator](https://github.com/p3nchan/orchestration-playbook)（姊妹 repo） |
+| 找 **runtime** ops pattern（circuit breaker、HITL、file blackboard） | — | [cc-orchestrator](https://github.com/p3nchan/cc-orchestrator)（姊妹 repo） |
 | 想找 framework 安裝（AutoGen / CrewAI / LangGraph） | — | 那些 framework |
 
-這個 repo 回答**「該蓋什麼」**。姊妹 repo [cc-orchestrator](https://github.com/p3nchan/orchestration-playbook) 回答**「怎麼讓它別倒下」**。
+這個 repo 回答**「該蓋什麼」**。姊妹 repo [cc-orchestrator](https://github.com/p3nchan/cc-orchestrator) 回答**「怎麼讓它別倒下」**。
 
 ---
 
@@ -307,7 +307,7 @@ decisions/         ← 為什麼蓋了這些（以及為什麼殺掉那些）
 |---|---|---|:---:|
 | Generator → Verifier → Refiner | GPT-5.4 (LangGraph) | 在事實/code 任務上比 debate 強 | 📋 Planning |
 | Planner → Executor → Replanner | GPT-5.4 (AutoGen) | 小型 planning loop 比多 agent 對話強 | 📋 Planning |
-| HITL Gate / Interrupt / Resume | GPT-5.4 + Gemini | 昂貴或不可逆動作必備 | ✅ 已搬到 [cc-orchestrator](https://github.com/p3nchan/orchestration-playbook/blob/main/patterns/hitl-escalation.md) |
+| HITL Gate / Interrupt / Resume | GPT-5.4 + Gemini | 昂貴或不可逆動作必備 | ✅ 已搬到 [cc-orchestrator](https://github.com/p3nchan/cc-orchestrator/blob/main/patterns/communication/hitl-escalation.md) |
 | Chain-of-Verification (CoVe) | Gemini | 產生 → 規劃驗證問題 → 檢查 → 修正 | 📋 Planning |
 | Skill-Based Dynamic Routing | Gemini | Dispatcher 按能力把任務派給專家 agent | 🤔 Considering |
 
